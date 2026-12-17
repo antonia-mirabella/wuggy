@@ -1,0 +1,14 @@
+with_hyphenation: 20544
+full: 9337
+multi_variant_first_kept: 1815
+partial: 10625
+skip_proper_noun: 92
+skip_not_single_word: 400
+other_unusable: 45
+partial_unalignable: 26
+partial_dropped_has_full: 12
+full_conflicting_homographs_dropped: 17
+unique full words: 8327
+unique partial words: 9931
+labelled positions in partial words: 51170
+split: train=6663 full + 9931 partial, dev=832, test=832
